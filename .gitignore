@@ -1,1 +1,4 @@
 PUBLICATION.md
+__pycache__/
+horizon/results_adapter.json
+horizon/results_static.json
