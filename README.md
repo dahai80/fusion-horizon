@@ -97,3 +97,6 @@ silently replaying 3 tools 18 times.
 
 Full analysis, transfer matrix, and threats to validity:
 `docs/2026-11-28-fusion-horizon-transfer-playbook.md`.
+
+Proposal to bring fault-injected, recovery-scored tasks to the Terminal-Bench
+ecosystem: [harbor-framework/terminal-bench-1#1481](https://github.com/harbor-framework/terminal-bench-1/issues/1481).
