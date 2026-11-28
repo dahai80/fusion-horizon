@@ -99,4 +99,8 @@ Full analysis, transfer matrix, and threats to validity:
 `docs/2026-11-28-fusion-horizon-transfer-playbook.md`.
 
 Proposal to bring fault-injected, recovery-scored tasks to the Terminal-Bench
-ecosystem: [harbor-framework/terminal-bench-1#1481](https://github.com/harbor-framework/terminal-bench-1/issues/1481).
+ecosystem: [harbor-framework/terminal-bench-1#1481](https://github.com/harbor-framework/terminal-bench-1/issues/1481),
+with two exemplar tasks ported into TB format as
+[PR #1482](https://github.com/harbor-framework/terminal-bench-1/pull/1482)
+(`flaky-api-pipeline`, `crash-resume-checkpoint` — both deterministic,
+pytest-graded with evidence-anchored verifiers).
