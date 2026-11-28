@@ -1,0 +1,24 @@
+{
+  "model": "mlx-community/Qwen3.5-4B-MLX-4bit",
+  "checks": [
+    {
+      "endpoint": "mlx-direct-default",
+      "tok": 47,
+      "ok": true,
+      "reply": "{\"ok\": true, \"n\": 7}"
+    },
+    {
+      "endpoint": "mlx-direct-override",
+      "tok": 47,
+      "ok": true,
+      "reply": "{\"ok\": true, \"n\": 7}"
+    },
+    {
+      "endpoint": "gateway-11432",
+      "tok": 47,
+      "ok": true,
+      "reply": "{\"ok\": true, \"n\": 7}"
+    }
+  ],
+  "all_ok": true
+}

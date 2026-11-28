@@ -1,0 +1,142 @@
+2026-11-28 12:29:19,634 INFO fusion_core.http_client available, FusionMLXClient uses with_retry+connection pool (path B)
+2026-11-28 12:29:19,710 INFO node type registered: xlsx_write
+2026-11-28 12:29:19,710 INFO node type registered: pptx_write
+2026-11-28 12:29:19,712 INFO node type registered: file_input
+2026-11-28 12:29:19,712 INFO node type registered: file_output
+2026-11-28 12:29:19,723 INFO node type registered: filter
+2026-11-28 12:29:19,723 INFO node type registered: loop
+2026-11-28 12:29:19,729 INFO node type registered: merge
+2026-11-28 12:29:19,729 INFO node type registered: wait_for_event
+2026-11-28 12:29:19,743 INFO Hook registered: workflow_start → _trajectory_workflow_start (priority=0)
+2026-11-28 12:29:19,743 INFO Hook registered: workflow_end → _trajectory_workflow_end (priority=0)
+2026-11-28 12:29:19,743 INFO Hook registered: workflow_cancel → _trajectory_workflow_cancel (priority=0)
+2026-11-28 12:29:19,743 INFO Hook registered: pre_node_execute → _trajectory_pre_node_execute (priority=0)
+2026-11-28 12:29:19,744 INFO Hook registered: post_node_execute → _trajectory_post_node_execute (priority=0)
+2026-11-28 12:29:19,744 INFO Hook registered: node_error → _trajectory_node_error (priority=0)
+2026-11-28 12:29:19,744 INFO Hook registered: session_start → _trajectory_session_start (priority=0)
+2026-11-28 12:29:19,744 INFO Hook registered: session_end → _trajectory_session_end (priority=0)
+2026-11-28 12:29:19,744 INFO Hook registered: agent_start → _trajectory_agent_start (priority=0)
+2026-11-28 12:29:19,744 INFO Hook registered: agent_stop → _trajectory_agent_stop (priority=0)
+2026-11-28 12:29:19,744 INFO Hook registered: permission_request → _trajectory_permission_request (priority=0)
+2026-11-28 12:29:19,744 INFO Hook registered: config_change → _trajectory_config_change (priority=0)
+2026-11-28 12:29:19,744 INFO Hook registered: notification → _trajectory_notification (priority=0)
+2026-11-28 12:29:19,744 INFO Hook registered: pre_compact → _trajectory_pre_compact (priority=0)
+2026-11-28 12:29:19,744 INFO TrajectoryRecorder registered 14 hook handlers, session=v13dag
+2026-11-28 12:29:19,744 INFO [v13_explore_0] run start: workflow=v13_real_dag nodes=5 hitl_mode=pause hitl_timeout=1800s concurrency=1 executors={'simple': 5}
+2026-11-28 12:29:19,744 WARNING Workflow 'v13_real_dag': 终端交付物缺少 verify_objective 前驱: ['file_output'] — 在交付物与顶层目标之间加 verify_objective 节点 (verification_policy=lenient)
+2026-11-28 12:29:19,861 INFO OpenTelemetry TracerProvider enabled
+2026-11-28 12:29:19,862 INFO outbox bridge enabled db=/Users/dahai/.fusion-cowork/outbox/outbox.db
+2026-11-28 12:29:19,863 INFO [v13_explore_0] step start: node=file_input node_id=file_input executor=simple
+2026-11-28 12:29:19,866 INFO ConfigCenter.load path=/Users/dahai/.fusion-cowork/config.json entries=1
+2026-11-28 12:29:19,868 INFO outbox store opened db=/Users/dahai/.fusion-cowork/outbox/outbox.db lease=60.0s
+2026-11-28 12:29:19,869 INFO [v13_explore_0] step end:   node=file_input verdict=success duration=0.005s executor=simple params={"run_id": "v13_explore_0"} error=
+2026-11-28 12:29:19,870 INFO [v13_explore_0] step start: node=filter node_id=filter executor=simple
+2026-11-28 12:29:19,871 INFO [v13_explore_0] step end:   node=filter verdict=success duration=0.001s executor=simple params={"files": "<list:6>", "total_count": 6, "total_size": "101.0B", "total_size_bytes": 101, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v13src_exp0_x6dmbr7i", "run_id": "v13_explore_0"} error=
+2026-11-28 12:29:19,872 INFO [v13_explore_0] step start: node=loop node_id=loop executor=simple
+2026-11-28 12:29:19,873 INFO [v13_explore_0] step end:   node=loop verdict=success duration=0.000s executor=simple params={"files": "<list:6>", "total_count": 6, "total_size": "101.0B", "total_size_bytes": 101, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v13src_exp0_x6dmbr7i", "run_id": "v13_explore_0"} error=
+2026-11-28 12:29:19,874 INFO [v13_explore_0] step start: node=merge node_id=merge executor=simple
+2026-11-28 12:29:19,875 INFO [v13_explore_0] step end:   node=merge verdict=success duration=0.000s executor=simple params={"passed": "<list:3>", "filtered": "<list:3>", "passed_count": 3, "filtered_count": 3, "results": "<list:2>", "total": 2, "success_count": 2, "failed_count": 0, "run_id": "v13_explore_0"} error=
+2026-11-28 12:29:19,876 INFO [v13_explore_0] step start: node=file_output node_id=file_output executor=simple
+2026-11-28 12:29:19,878 INFO [v13_explore_0] step end:   node=file_output verdict=success duration=0.001s executor=simple params={"merged": "<list:5>", "run_id": "v13_explore_0"} error=
+2026-11-28 12:29:19,879 INFO [v13_explore_0] run end:    outcome=success total=0.134s steps=5 concurrency=1 executors={'simple': 5}
+2026-11-28 12:29:19,879 WARNING explore 0: status=WorkflowStatus.SUCCESS verify=True
+2026-11-28 12:29:19,881 INFO Hook registered: workflow_start → _trajectory_workflow_start (priority=0)
+2026-11-28 12:29:19,881 INFO Hook registered: workflow_end → _trajectory_workflow_end (priority=0)
+2026-11-28 12:29:19,881 INFO Hook registered: workflow_cancel → _trajectory_workflow_cancel (priority=0)
+2026-11-28 12:29:19,881 INFO Hook registered: pre_node_execute → _trajectory_pre_node_execute (priority=0)
+2026-11-28 12:29:19,881 INFO Hook registered: post_node_execute → _trajectory_post_node_execute (priority=0)
+2026-11-28 12:29:19,881 INFO Hook registered: node_error → _trajectory_node_error (priority=0)
+2026-11-28 12:29:19,881 INFO Hook registered: session_start → _trajectory_session_start (priority=0)
+2026-11-28 12:29:19,881 INFO Hook registered: session_end → _trajectory_session_end (priority=0)
+2026-11-28 12:29:19,881 INFO Hook registered: agent_start → _trajectory_agent_start (priority=0)
+2026-11-28 12:29:19,881 INFO Hook registered: agent_stop → _trajectory_agent_stop (priority=0)
+2026-11-28 12:29:19,881 INFO Hook registered: permission_request → _trajectory_permission_request (priority=0)
+2026-11-28 12:29:19,882 INFO Hook registered: config_change → _trajectory_config_change (priority=0)
+2026-11-28 12:29:19,882 INFO Hook registered: notification → _trajectory_notification (priority=0)
+2026-11-28 12:29:19,882 INFO Hook registered: pre_compact → _trajectory_pre_compact (priority=0)
+2026-11-28 12:29:19,882 INFO TrajectoryRecorder registered 14 hook handlers, session=v13dag
+2026-11-28 12:29:19,882 INFO [v13_explore_1] run start: workflow=v13_real_dag nodes=5 hitl_mode=pause hitl_timeout=1800s concurrency=1 executors={'simple': 5}
+2026-11-28 12:29:19,882 WARNING Workflow 'v13_real_dag': 终端交付物缺少 verify_objective 前驱: ['file_output'] — 在交付物与顶层目标之间加 verify_objective 节点 (verification_policy=lenient)
+2026-11-28 12:29:19,883 INFO [v13_explore_1] step start: node=file_input node_id=file_input executor=simple
+2026-11-28 12:29:19,885 INFO [v13_explore_1] step end:   node=file_input verdict=success duration=0.001s executor=simple params={"run_id": "v13_explore_1"} error=
+2026-11-28 12:29:19,886 INFO [v13_explore_1] step start: node=filter node_id=filter executor=simple
+2026-11-28 12:29:19,887 INFO [v13_explore_1] step end:   node=filter verdict=success duration=0.001s executor=simple params={"files": "<list:8>", "total_count": 8, "total_size": "145.0B", "total_size_bytes": 145, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v13src_exp1_c5pw4b7s", "run_id": "v13_explore_1"} error=
+2026-11-28 12:29:19,888 INFO [v13_explore_1] step start: node=loop node_id=loop executor=simple
+2026-11-28 12:29:19,889 INFO [v13_explore_1] step end:   node=loop verdict=success duration=0.000s executor=simple params={"files": "<list:8>", "total_count": 8, "total_size": "145.0B", "total_size_bytes": 145, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v13src_exp1_c5pw4b7s", "run_id": "v13_explore_1"} error=
+2026-11-28 12:29:19,890 INFO [v13_explore_1] step start: node=merge node_id=merge executor=simple
+2026-11-28 12:29:19,891 INFO [v13_explore_1] step end:   node=merge verdict=success duration=0.000s executor=simple params={"passed": "<list:5>", "filtered": "<list:3>", "passed_count": 5, "filtered_count": 3, "results": "<list:1>", "total": 1, "success_count": 1, "failed_count": 0, "run_id": "v13_explore_1"} error=
+2026-11-28 12:29:19,892 INFO [v13_explore_1] step start: node=file_output node_id=file_output executor=simple
+2026-11-28 12:29:19,893 INFO [v13_explore_1] step end:   node=file_output verdict=success duration=0.001s executor=simple params={"merged": "<list:6>", "run_id": "v13_explore_1"} error=
+2026-11-28 12:29:19,894 INFO [v13_explore_1] run end:    outcome=success total=0.012s steps=5 concurrency=1 executors={'simple': 5}
+2026-11-28 12:29:19,894 WARNING explore 1: status=WorkflowStatus.SUCCESS verify=True
+2026-11-28 12:29:19,897 INFO Hook registered: workflow_start → _trajectory_workflow_start (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: workflow_end → _trajectory_workflow_end (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: workflow_cancel → _trajectory_workflow_cancel (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: pre_node_execute → _trajectory_pre_node_execute (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: post_node_execute → _trajectory_post_node_execute (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: node_error → _trajectory_node_error (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: session_start → _trajectory_session_start (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: session_end → _trajectory_session_end (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: agent_start → _trajectory_agent_start (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: agent_stop → _trajectory_agent_stop (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: permission_request → _trajectory_permission_request (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: config_change → _trajectory_config_change (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: notification → _trajectory_notification (priority=0)
+2026-11-28 12:29:19,897 INFO Hook registered: pre_compact → _trajectory_pre_compact (priority=0)
+2026-11-28 12:29:19,897 INFO TrajectoryRecorder registered 14 hook handlers, session=v13dag
+2026-11-28 12:29:19,897 INFO [v13_explore_2] run start: workflow=v13_real_dag nodes=5 hitl_mode=pause hitl_timeout=1800s concurrency=1 executors={'simple': 5}
+2026-11-28 12:29:19,897 WARNING Workflow 'v13_real_dag': 终端交付物缺少 verify_objective 前驱: ['file_output'] — 在交付物与顶层目标之间加 verify_objective 节点 (verification_policy=lenient)
+2026-11-28 12:29:19,899 INFO [v13_explore_2] step start: node=file_input node_id=file_input executor=simple
+2026-11-28 12:29:19,901 INFO [v13_explore_2] step end:   node=file_input verdict=success duration=0.001s executor=simple params={"run_id": "v13_explore_2"} error=
+2026-11-28 12:29:19,902 INFO [v13_explore_2] step start: node=filter node_id=filter executor=simple
+2026-11-28 12:29:19,903 INFO [v13_explore_2] step end:   node=filter verdict=success duration=0.001s executor=simple params={"files": "<list:7>", "total_count": 7, "total_size": "99.0B", "total_size_bytes": 99, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v13src_exp2_pqqnbyvv", "run_id": "v13_explore_2"} error=
+2026-11-28 12:29:19,904 INFO [v13_explore_2] step start: node=loop node_id=loop executor=simple
+2026-11-28 12:29:19,905 INFO [v13_explore_2] step end:   node=loop verdict=success duration=0.000s executor=simple params={"files": "<list:7>", "total_count": 7, "total_size": "99.0B", "total_size_bytes": 99, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v13src_exp2_pqqnbyvv", "run_id": "v13_explore_2"} error=
+2026-11-28 12:29:19,906 INFO [v13_explore_2] step start: node=merge node_id=merge executor=simple
+2026-11-28 12:29:19,907 INFO [v13_explore_2] step end:   node=merge verdict=success duration=0.000s executor=simple params={"passed": "<list:2>", "filtered": "<list:5>", "passed_count": 2, "filtered_count": 5, "results": "<list:4>", "total": 4, "success_count": 4, "failed_count": 0, "run_id": "v13_explore_2"} error=
+2026-11-28 12:29:19,908 INFO [v13_explore_2] step start: node=file_output node_id=file_output executor=simple
+2026-11-28 12:29:19,910 INFO [v13_explore_2] step end:   node=file_output verdict=success duration=0.001s executor=simple params={"merged": "<list:6>", "run_id": "v13_explore_2"} error=
+2026-11-28 12:29:19,910 INFO [v13_explore_2] run end:    outcome=success total=0.013s steps=5 concurrency=1 executors={'simple': 5}
+2026-11-28 12:29:19,911 WARNING explore 2: status=WorkflowStatus.SUCCESS verify=True
+2026-11-28 12:29:19,912 WARNING steps recovered: 5, ids=['file_input', 'filter', 'loop', 'merge', 'file_output'], upstream=[[], ['file_input'], ['file_input'], ['filter', 'loop'], ['merge']]
+2026-11-28 12:29:57,249 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 12:29:57,251 INFO cond_distill: compiled 5 steps
+2026-11-28 12:29:57,252 INFO cond_distill: workflow compiled with 5 nodes (dag_shape=True)
+2026-11-28 12:29:57,252 INFO flywheel_compile: compiled 5 nodes
+2026-11-28 12:29:57,252 WARNING compiled plan: 5 steps
+2026-11-28 12:29:57,252 WARNING plan step: node=file_input id=file_input upstream=[]
+2026-11-28 12:29:57,252 WARNING plan step: node=filter id=filter upstream=['file_input']
+2026-11-28 12:29:57,252 WARNING plan step: node=loop id=loop upstream=['file_input']
+2026-11-28 12:29:57,252 WARNING plan step: node=merge id=merge upstream=['filter', 'loop']
+2026-11-28 12:29:57,252 WARNING plan step: node=file_output id=file_output upstream=['merge']
+2026-11-28 12:29:57,257 INFO cond_distill: workflow compiled with 5 nodes (dag_shape=True)
+2026-11-28 12:29:57,257 INFO [v13_hold_0] run start: workflow=v13_hold_0 nodes=5 hitl_mode=pause hitl_timeout=1800s concurrency=1 executors={'simple': 5}
+2026-11-28 12:29:57,257 WARNING Workflow 'v13_hold_0': 终端交付物缺少 verify_objective 前驱: ['file_output'] — 在交付物与顶层目标之间加 verify_objective 节点 (verification_policy=lenient)
+2026-11-28 12:29:57,258 INFO [v13_hold_0] step start: node=file_input node_id=file_input executor=simple
+2026-11-28 12:29:57,260 INFO [v13_hold_0] step end:   node=file_input verdict=success duration=0.002s executor=simple params={"run_id": "v13_hold_0"} error=
+2026-11-28 12:29:57,260 INFO [v13_hold_0] step start: node=filter node_id=filter executor=simple
+2026-11-28 12:29:57,261 INFO [v13_hold_0] step end:   node=filter verdict=success duration=0.001s executor=simple params={"files": "<list:11>", "total_count": 11, "total_size": "200.0B", "total_size_bytes": 200, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v13src_hold0_gvjx3shd", "run_id": "v13_hold_0"} error=
+2026-11-28 12:29:57,262 INFO [v13_hold_0] step start: node=loop node_id=loop executor=simple
+2026-11-28 12:29:57,263 INFO [v13_hold_0] step end:   node=loop verdict=success duration=0.001s executor=simple params={"files": "<list:11>", "total_count": 11, "total_size": "200.0B", "total_size_bytes": 200, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v13src_hold0_gvjx3shd", "run_id": "v13_hold_0"} error=
+2026-11-28 12:29:57,263 INFO [v13_hold_0] step start: node=merge node_id=merge executor=simple
+2026-11-28 12:29:57,264 INFO [v13_hold_0] step end:   node=merge verdict=success duration=0.001s executor=simple params={"passed": "<list:6>", "filtered": "<list:5>", "passed_count": 6, "filtered_count": 5, "results": "<list:3>", "total": 3, "success_count": 3, "failed_count": 0, "run_id": "v13_hold_0"} error=
+2026-11-28 12:29:57,265 INFO [v13_hold_0] step start: node=file_output node_id=file_output executor=simple
+2026-11-28 12:29:57,266 INFO [v13_hold_0] step end:   node=file_output verdict=success duration=0.001s executor=simple params={"merged": "<list:9>", "run_id": "v13_hold_0"} error=
+2026-11-28 12:29:57,266 INFO [v13_hold_0] run end:    outcome=success total=0.009s steps=5 concurrency=1 executors={'simple': 5}
+2026-11-28 12:29:57,267 WARNING held 0: status=WorkflowStatus.SUCCESS verify=True
+2026-11-28 12:29:57,270 INFO cond_distill: workflow compiled with 5 nodes (dag_shape=True)
+2026-11-28 12:29:57,270 INFO [v13_hold_1] run start: workflow=v13_hold_1 nodes=5 hitl_mode=pause hitl_timeout=1800s concurrency=1 executors={'simple': 5}
+2026-11-28 12:29:57,271 WARNING Workflow 'v13_hold_1': 终端交付物缺少 verify_objective 前驱: ['file_output'] — 在交付物与顶层目标之间加 verify_objective 节点 (verification_policy=lenient)
+2026-11-28 12:29:57,271 INFO [v13_hold_1] step start: node=file_input node_id=file_input executor=simple
+2026-11-28 12:29:57,273 INFO [v13_hold_1] step end:   node=file_input verdict=success duration=0.002s executor=simple params={"run_id": "v13_hold_1"} error=
+2026-11-28 12:29:57,275 INFO [v13_hold_1] step start: node=filter node_id=filter executor=simple
+2026-11-28 12:29:57,276 INFO [v13_hold_1] step end:   node=filter verdict=success duration=0.001s executor=simple params={"files": "<list:9>", "total_count": 9, "total_size": "106.0B", "total_size_bytes": 106, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v13src_hold1_oggfa240", "run_id": "v13_hold_1"} error=
+2026-11-28 12:29:57,276 INFO [v13_hold_1] step start: node=loop node_id=loop executor=simple
+2026-11-28 12:29:57,277 INFO [v13_hold_1] step end:   node=loop verdict=success duration=0.001s executor=simple params={"files": "<list:9>", "total_count": 9, "total_size": "106.0B", "total_size_bytes": 106, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v13src_hold1_oggfa240", "run_id": "v13_hold_1"} error=
+2026-11-28 12:29:57,278 INFO [v13_hold_1] step start: node=merge node_id=merge executor=simple
+2026-11-28 12:29:57,278 INFO [v13_hold_1] step end:   node=merge verdict=success duration=0.000s executor=simple params={"passed": "<list:1>", "filtered": "<list:8>", "passed_count": 1, "filtered_count": 8, "results": "<list:5>", "total": 5, "success_count": 5, "failed_count": 0, "run_id": "v13_hold_1"} error=
+2026-11-28 12:29:57,278 INFO [v13_hold_1] step start: node=file_output node_id=file_output executor=simple
+2026-11-28 12:29:57,280 INFO [v13_hold_1] step end:   node=file_output verdict=success duration=0.001s executor=simple params={"merged": "<list:6>", "run_id": "v13_hold_1"} error=
+2026-11-28 12:29:57,280 INFO [v13_hold_1] run end:    outcome=success total=0.009s steps=5 concurrency=1 executors={'simple': 5}
+2026-11-28 12:29:57,280 WARNING held 1: status=WorkflowStatus.SUCCESS verify=True
+2026-11-28 12:29:57,281 WARNING v13 real-DAG e2e: all_ok=True

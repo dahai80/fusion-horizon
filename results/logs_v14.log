@@ -1,0 +1,117 @@
+2026-11-28 15:02:08,510 INFO fusion_core.http_client available, FusionMLXClient uses with_retry+connection pool (path B)
+2026-11-28 15:02:08,660 INFO node type registered: xlsx_write
+2026-11-28 15:02:08,660 INFO node type registered: pptx_write
+2026-11-28 15:02:08,661 INFO node type registered: file_input
+2026-11-28 15:02:08,661 INFO node type registered: file_output
+2026-11-28 15:02:08,662 INFO node type registered: filter
+2026-11-28 15:02:08,662 INFO node type registered: loop
+2026-11-28 15:02:08,663 INFO node type registered: merge
+2026-11-28 15:02:08,663 INFO node type registered: wait_for_event
+2026-11-28 15:02:08,680 INFO Hook registered: workflow_start → _trajectory_workflow_start (priority=0)
+2026-11-28 15:02:08,680 INFO Hook registered: workflow_end → _trajectory_workflow_end (priority=0)
+2026-11-28 15:02:08,680 INFO Hook registered: workflow_cancel → _trajectory_workflow_cancel (priority=0)
+2026-11-28 15:02:08,680 INFO Hook registered: pre_node_execute → _trajectory_pre_node_execute (priority=0)
+2026-11-28 15:02:08,680 INFO Hook registered: post_node_execute → _trajectory_post_node_execute (priority=0)
+2026-11-28 15:02:08,681 INFO Hook registered: node_error → _trajectory_node_error (priority=0)
+2026-11-28 15:02:08,681 INFO Hook registered: session_start → _trajectory_session_start (priority=0)
+2026-11-28 15:02:08,681 INFO Hook registered: session_end → _trajectory_session_end (priority=0)
+2026-11-28 15:02:08,681 INFO Hook registered: agent_start → _trajectory_agent_start (priority=0)
+2026-11-28 15:02:08,681 INFO Hook registered: agent_stop → _trajectory_agent_stop (priority=0)
+2026-11-28 15:02:08,681 INFO Hook registered: permission_request → _trajectory_permission_request (priority=0)
+2026-11-28 15:02:08,681 INFO Hook registered: config_change → _trajectory_config_change (priority=0)
+2026-11-28 15:02:08,681 INFO Hook registered: notification → _trajectory_notification (priority=0)
+2026-11-28 15:02:08,681 INFO Hook registered: pre_compact → _trajectory_pre_compact (priority=0)
+2026-11-28 15:02:08,681 INFO TrajectoryRecorder registered 14 hook handlers, session=v12e2e
+2026-11-28 15:02:08,681 INFO [v12_explore_0] run start: workflow=v12_real_etl nodes=3 hitl_mode=pause hitl_timeout=1800s concurrency=1 executors={'simple': 3}
+2026-11-28 15:02:08,681 WARNING Workflow 'v12_real_etl': 终端交付物缺少 verify_objective 前驱: ['file_output'] — 在交付物与顶层目标之间加 verify_objective 节点 (verification_policy=lenient)
+2026-11-28 15:02:08,974 INFO OpenTelemetry TracerProvider enabled
+2026-11-28 15:02:08,979 INFO outbox bridge enabled db=/Users/dahai/.fusion-cowork/outbox/outbox.db
+2026-11-28 15:02:08,979 INFO [v12_explore_0] step start: node=file_input node_id=file_input executor=simple
+2026-11-28 15:02:08,984 INFO ConfigCenter.load path=/Users/dahai/.fusion-cowork/config.json entries=1
+2026-11-28 15:02:08,986 INFO outbox store opened db=/Users/dahai/.fusion-cowork/outbox/outbox.db lease=60.0s
+2026-11-28 15:02:08,988 INFO [v12_explore_0] step end:   node=file_input verdict=success duration=0.008s executor=simple params={"run_id": "v12_explore_0"} error=
+2026-11-28 15:02:08,990 INFO [v12_explore_0] step start: node=filter_json node_id=filter_json executor=simple
+2026-11-28 15:02:08,992 INFO [v12_explore_0] step end:   node=filter_json verdict=success duration=0.001s executor=simple params={"files": "<list:6>", "total_count": 6, "total_size": "101.0B", "total_size_bytes": 101, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v12src_exp0_4m03s9nq", "run_id": "v12_explore_0"} error=
+2026-11-28 15:02:08,993 INFO [v12_explore_0] step start: node=file_output node_id=file_output executor=simple
+2026-11-28 15:02:08,996 INFO [v12_explore_0] step end:   node=file_output verdict=success duration=0.002s executor=simple params={"data": "<list:3>", "run_id": "v12_explore_0"} error=
+2026-11-28 15:02:08,997 INFO [v12_explore_0] run end:    outcome=success total=0.315s steps=3 concurrency=1 executors={'simple': 3}
+2026-11-28 15:02:08,998 WARNING explore 0: status=WorkflowStatus.SUCCESS verify=True
+2026-11-28 15:02:09,004 INFO Hook registered: workflow_start → _trajectory_workflow_start (priority=0)
+2026-11-28 15:02:09,004 INFO Hook registered: workflow_end → _trajectory_workflow_end (priority=0)
+2026-11-28 15:02:09,004 INFO Hook registered: workflow_cancel → _trajectory_workflow_cancel (priority=0)
+2026-11-28 15:02:09,004 INFO Hook registered: pre_node_execute → _trajectory_pre_node_execute (priority=0)
+2026-11-28 15:02:09,004 INFO Hook registered: post_node_execute → _trajectory_post_node_execute (priority=0)
+2026-11-28 15:02:09,004 INFO Hook registered: node_error → _trajectory_node_error (priority=0)
+2026-11-28 15:02:09,004 INFO Hook registered: session_start → _trajectory_session_start (priority=0)
+2026-11-28 15:02:09,005 INFO Hook registered: session_end → _trajectory_session_end (priority=0)
+2026-11-28 15:02:09,005 INFO Hook registered: agent_start → _trajectory_agent_start (priority=0)
+2026-11-28 15:02:09,005 INFO Hook registered: agent_stop → _trajectory_agent_stop (priority=0)
+2026-11-28 15:02:09,005 INFO Hook registered: permission_request → _trajectory_permission_request (priority=0)
+2026-11-28 15:02:09,005 INFO Hook registered: config_change → _trajectory_config_change (priority=0)
+2026-11-28 15:02:09,005 INFO Hook registered: notification → _trajectory_notification (priority=0)
+2026-11-28 15:02:09,005 INFO Hook registered: pre_compact → _trajectory_pre_compact (priority=0)
+2026-11-28 15:02:09,005 INFO TrajectoryRecorder registered 14 hook handlers, session=v12e2e
+2026-11-28 15:02:09,005 INFO [v12_explore_1] run start: workflow=v12_real_etl nodes=3 hitl_mode=pause hitl_timeout=1800s concurrency=1 executors={'simple': 3}
+2026-11-28 15:02:09,006 WARNING Workflow 'v12_real_etl': 终端交付物缺少 verify_objective 前驱: ['file_output'] — 在交付物与顶层目标之间加 verify_objective 节点 (verification_policy=lenient)
+2026-11-28 15:02:09,007 INFO [v12_explore_1] step start: node=file_input node_id=file_input executor=simple
+2026-11-28 15:02:09,010 INFO [v12_explore_1] step end:   node=file_input verdict=success duration=0.002s executor=simple params={"run_id": "v12_explore_1"} error=
+2026-11-28 15:02:09,011 INFO [v12_explore_1] step start: node=filter_json node_id=filter_json executor=simple
+2026-11-28 15:02:09,013 INFO [v12_explore_1] step end:   node=filter_json verdict=success duration=0.001s executor=simple params={"files": "<list:8>", "total_count": 8, "total_size": "145.0B", "total_size_bytes": 145, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v12src_exp1_ef3b0yhg", "run_id": "v12_explore_1"} error=
+2026-11-28 15:02:09,014 INFO [v12_explore_1] step start: node=file_output node_id=file_output executor=simple
+2026-11-28 15:02:09,016 INFO [v12_explore_1] step end:   node=file_output verdict=success duration=0.001s executor=simple params={"data": "<list:5>", "run_id": "v12_explore_1"} error=
+2026-11-28 15:02:09,017 INFO [v12_explore_1] run end:    outcome=success total=0.011s steps=3 concurrency=1 executors={'simple': 3}
+2026-11-28 15:02:09,017 WARNING explore 1: status=WorkflowStatus.SUCCESS verify=True
+2026-11-28 15:02:09,021 INFO Hook registered: workflow_start → _trajectory_workflow_start (priority=0)
+2026-11-28 15:02:09,021 INFO Hook registered: workflow_end → _trajectory_workflow_end (priority=0)
+2026-11-28 15:02:09,021 INFO Hook registered: workflow_cancel → _trajectory_workflow_cancel (priority=0)
+2026-11-28 15:02:09,021 INFO Hook registered: pre_node_execute → _trajectory_pre_node_execute (priority=0)
+2026-11-28 15:02:09,021 INFO Hook registered: post_node_execute → _trajectory_post_node_execute (priority=0)
+2026-11-28 15:02:09,021 INFO Hook registered: node_error → _trajectory_node_error (priority=0)
+2026-11-28 15:02:09,021 INFO Hook registered: session_start → _trajectory_session_start (priority=0)
+2026-11-28 15:02:09,021 INFO Hook registered: session_end → _trajectory_session_end (priority=0)
+2026-11-28 15:02:09,021 INFO Hook registered: agent_start → _trajectory_agent_start (priority=0)
+2026-11-28 15:02:09,022 INFO Hook registered: agent_stop → _trajectory_agent_stop (priority=0)
+2026-11-28 15:02:09,022 INFO Hook registered: permission_request → _trajectory_permission_request (priority=0)
+2026-11-28 15:02:09,022 INFO Hook registered: config_change → _trajectory_config_change (priority=0)
+2026-11-28 15:02:09,022 INFO Hook registered: notification → _trajectory_notification (priority=0)
+2026-11-28 15:02:09,022 INFO Hook registered: pre_compact → _trajectory_pre_compact (priority=0)
+2026-11-28 15:02:09,022 INFO TrajectoryRecorder registered 14 hook handlers, session=v12e2e
+2026-11-28 15:02:09,022 INFO [v12_explore_2] run start: workflow=v12_real_etl nodes=3 hitl_mode=pause hitl_timeout=1800s concurrency=1 executors={'simple': 3}
+2026-11-28 15:02:09,022 WARNING Workflow 'v12_real_etl': 终端交付物缺少 verify_objective 前驱: ['file_output'] — 在交付物与顶层目标之间加 verify_objective 节点 (verification_policy=lenient)
+2026-11-28 15:02:09,025 INFO [v12_explore_2] step start: node=file_input node_id=file_input executor=simple
+2026-11-28 15:02:09,028 INFO [v12_explore_2] step end:   node=file_input verdict=success duration=0.002s executor=simple params={"run_id": "v12_explore_2"} error=
+2026-11-28 15:02:09,029 INFO [v12_explore_2] step start: node=filter_json node_id=filter_json executor=simple
+2026-11-28 15:02:09,031 INFO [v12_explore_2] step end:   node=filter_json verdict=success duration=0.001s executor=simple params={"files": "<list:7>", "total_count": 7, "total_size": "99.0B", "total_size_bytes": 99, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v12src_exp2__rgcxx8p", "run_id": "v12_explore_2"} error=
+2026-11-28 15:02:09,032 INFO [v12_explore_2] step start: node=file_output node_id=file_output executor=simple
+2026-11-28 15:02:09,034 INFO [v12_explore_2] step end:   node=file_output verdict=success duration=0.002s executor=simple params={"data": "<list:2>", "run_id": "v12_explore_2"} error=
+2026-11-28 15:02:09,036 INFO [v12_explore_2] run end:    outcome=success total=0.013s steps=3 concurrency=1 executors={'simple': 3}
+2026-11-28 15:02:09,036 WARNING explore 2: status=WorkflowStatus.SUCCESS verify=True
+2026-11-28 15:02:09,037 WARNING steps recovered from JSONL: 3
+2026-11-28 15:02:38,066 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 15:02:38,067 INFO cond_distill: compiled 3 steps
+2026-11-28 15:02:38,067 INFO cond_distill: workflow compiled with 3 nodes (dag_shape=True)
+2026-11-28 15:02:38,067 INFO flywheel_compile: compiled 3 nodes
+2026-11-28 15:02:38,067 WARNING compiled plan: 3 steps, nodes ['file_input', 'filter_json', 'file_output']
+2026-11-28 15:02:38,070 INFO cond_distill: workflow compiled with 3 nodes (dag_shape=True)
+2026-11-28 15:02:38,070 INFO [v12_hold_0] run start: workflow=v12_hold_0 nodes=3 hitl_mode=pause hitl_timeout=1800s concurrency=1 executors={'simple': 3}
+2026-11-28 15:02:38,071 WARNING Workflow 'v12_hold_0': 终端交付物缺少 verify_objective 前驱: ['file_output'] — 在交付物与顶层目标之间加 verify_objective 节点 (verification_policy=lenient)
+2026-11-28 15:02:38,071 INFO [v12_hold_0] step start: node=file_input node_id=file_input executor=simple
+2026-11-28 15:02:38,072 INFO [v12_hold_0] step end:   node=file_input verdict=success duration=0.001s executor=simple params={"run_id": "v12_hold_0"} error=
+2026-11-28 15:02:38,073 INFO [v12_hold_0] step start: node=filter_json node_id=filter_json executor=simple
+2026-11-28 15:02:38,074 INFO [v12_hold_0] step end:   node=filter_json verdict=success duration=0.001s executor=simple params={"files": "<list:11>", "total_count": 11, "total_size": "200.0B", "total_size_bytes": 200, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v12src_hold0__b2la_25", "run_id": "v12_hold_0"} error=
+2026-11-28 15:02:38,074 INFO [v12_hold_0] step start: node=file_output node_id=file_output executor=simple
+2026-11-28 15:02:38,076 INFO [v12_hold_0] step end:   node=file_output verdict=success duration=0.001s executor=simple params={"data": "<list:6>", "run_id": "v12_hold_0"} error=
+2026-11-28 15:02:38,076 INFO [v12_hold_0] run end:    outcome=success total=0.006s steps=3 concurrency=1 executors={'simple': 3}
+2026-11-28 15:02:38,077 WARNING held 0: status=WorkflowStatus.SUCCESS verify=True
+2026-11-28 15:02:38,081 INFO cond_distill: workflow compiled with 3 nodes (dag_shape=True)
+2026-11-28 15:02:38,081 INFO [v12_hold_1] run start: workflow=v12_hold_1 nodes=3 hitl_mode=pause hitl_timeout=1800s concurrency=1 executors={'simple': 3}
+2026-11-28 15:02:38,081 WARNING Workflow 'v12_hold_1': 终端交付物缺少 verify_objective 前驱: ['file_output'] — 在交付物与顶层目标之间加 verify_objective 节点 (verification_policy=lenient)
+2026-11-28 15:02:38,082 INFO [v12_hold_1] step start: node=file_input node_id=file_input executor=simple
+2026-11-28 15:02:38,084 INFO [v12_hold_1] step end:   node=file_input verdict=success duration=0.002s executor=simple params={"run_id": "v12_hold_1"} error=
+2026-11-28 15:02:38,085 INFO [v12_hold_1] step start: node=filter_json node_id=filter_json executor=simple
+2026-11-28 15:02:38,086 INFO [v12_hold_1] step end:   node=filter_json verdict=success duration=0.001s executor=simple params={"files": "<list:9>", "total_count": 9, "total_size": "106.0B", "total_size_bytes": 106, "source_path": "/var/folders/kp/l6w8_qb116v5vlt_pgl5f_gh0000gn/T/v12src_hold1_4lu2pn61", "run_id": "v12_hold_1"} error=
+2026-11-28 15:02:38,086 INFO [v12_hold_1] step start: node=file_output node_id=file_output executor=simple
+2026-11-28 15:02:38,087 INFO [v12_hold_1] step end:   node=file_output verdict=success duration=0.001s executor=simple params={"data": "<list:1>", "run_id": "v12_hold_1"} error=
+2026-11-28 15:02:38,088 INFO [v12_hold_1] run end:    outcome=success total=0.007s steps=3 concurrency=1 executors={'simple': 3}
+2026-11-28 15:02:38,088 WARNING held 1: status=WorkflowStatus.SUCCESS verify=True
+2026-11-28 15:02:38,089 WARNING v12 real-engine e2e: all_ok=True

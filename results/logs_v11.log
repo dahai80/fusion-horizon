@@ -1,0 +1,26 @@
+2026-11-28 09:47:58,967 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:47:58,969 WARNING align done: 2640 tok
+2026-11-28 09:48:01,714 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:04,046 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:04,047 WARNING fam_210 strict=True unknown=0 tok=245
+2026-11-28 09:48:06,358 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:06,359 WARNING fam_211 strict=True unknown=0 tok=126
+2026-11-28 09:48:10,493 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:13,856 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:13,857 WARNING fam_212 strict=True unknown=0 tok=247
+2026-11-28 09:48:21,604 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:21,605 WARNING fam_213 strict=True unknown=0 tok=123
+2026-11-28 09:48:21,605 WARNING fam_214 strict=True unknown=0 tok=0
+2026-11-28 09:48:25,222 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:25,223 WARNING fam_215 strict=True unknown=0 tok=121
+2026-11-28 09:48:25,269 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:25,287 WARNING fam_216 strict=True unknown=0 tok=119
+2026-11-28 09:48:25,312 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:25,312 WARNING fam_217 strict=True unknown=0 tok=119
+2026-11-28 09:48:25,366 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:25,382 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:25,382 WARNING fam_218 strict=True unknown=0 tok=245
+2026-11-28 09:48:29,195 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:32,940 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 09:48:32,942 WARNING fam_219 strict=True unknown=0 tok=247
+2026-11-28 09:48:32,942 WARNING v11 real-vocabulary: 10/10 strict, unknown 0.0, tok 159, align 2640
