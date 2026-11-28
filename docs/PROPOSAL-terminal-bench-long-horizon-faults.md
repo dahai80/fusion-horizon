@@ -59,7 +59,7 @@ detects and recovers. METR's horizon work shows task-length doubling every
 - The transfer boundary is **tool naming, not task structure**: one ~1.5k-token
   vocabulary-alignment call crosses it. DAG shape transfers for free.
 - Full matrix, threats to validity, and artifacts:
-  [fusion-horizon repo — link on publication].
+  https://github.com/dahai80/fusion-horizon.
 
 ## What we are asking
 
@@ -81,10 +81,10 @@ detects and recovers. METR's horizon work shows task-length doubling every
 ## Artifacts
 
 - Benchmark code, results (per-version JSON + logs), and the technical
-  report: [public repo — link on publication]
+  report: https://github.com/dahai80/fusion-horizon
 - Reproducibility: any OpenAI-compatible endpoint via two env vars;
   models via the HF mirror; compiled arms deterministic at temp 0
-- Contact: [maintainer contact on publication]
+- Contact: dahai80 (GitHub) — issues on the fusion-horizon repo
 
 *Nothing in this proposal has been publicly claimed yet; all numbers ship
 with artifacts and are open to third-party rerun.*
